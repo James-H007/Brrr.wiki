@@ -33,7 +33,9 @@
 
 * When hovering over a user profile picture next to a post, do we want a preview post up of their blog?
 
-* When looking at a users post and traveling to notes, do we an oldest vs newest post filter?
+* When looking at a users post and traveling to notes, do we an oldest vs newest post filter?\
+
+*Should users be able to edit/ delete their comments?
 
 
 
