@@ -29,6 +29,11 @@
 
 * What will be the character limit on blog names, blog titles, post titles, post bodies, and tags?
 
+* Will our edit blog page have a side bar for posts, following, blog settings? If so, we could use this component in the user drop down as well.
+
+* When hovering over a user profile picture next to a post, do we want a preview post up of their blog?
+
+* When looking at a users post and traveling to notes, do we an oldest vs newest post filter?
 
 
 
