@@ -5,3 +5,30 @@
 
 * When traveling to different pages, like the user following or user likes, do we want the user radar and the "Check out these blogs" tab to be present? If so, should we just have a default template with both of those things included?
 
+* What will be under feed when a new account is created? 
+
+* Do we want post filters?(Mature, ect)
+
+* Do post include tags? If so will there be a tab to filter by tags?
+
+* Is our blog/ user posts route going to include the blog name or Id? For instance, api/blogs/:id or api/blogs/SterlingsBlog ?
+
+* Is user settings going to include delete user?
+
+* Will users be able to make posts privately?
+
+* Do we want to include the "palette" tab under users drop-down that has many themes? Or do we want light and dark mode, or no choice at all?
+
+* Will we include query filters?
+
+* If the user see's their own post in feed, will it include an edit and delete button? 
+
+* Any time we edit or delete a post, blog, user setting changes, do we want a "Are you sure you want to apply these settings?" popup?
+
+* Will user settings page include the ability to set a birthday and changing email?
+
+* What will be the character limit on blog names, blog titles, post titles, post bodies, and tags?
+
+
+
+
