@@ -39,9 +39,9 @@
 
 * Should videos on the feed automatically play when scrolled over? 
 
-Future additions: 
-  Separate drop downs per blog
-  Chat
+* Future additions: 
+  * Separate drop downs per blog
+  * Chat
   
 
 
