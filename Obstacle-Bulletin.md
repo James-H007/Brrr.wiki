@@ -37,6 +37,7 @@
 
 * Should users be able to edit/ delete their comments?
 
+* Should videos on the feed automatically play when scrolled over? 
 
 Future additions: 
   Separate drop downs per blog
