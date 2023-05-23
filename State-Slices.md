@@ -27,3 +27,64 @@
 ### Comments
 * Contains the following:
   * Id, post_id, user_id, comment, created_at, updated_at
+
+state: {
+  users: {
+    [userId]: {
+      id: userId,
+      firstName: '',
+      lastName: '',
+      password: '',
+      email: '',
+      created_at: '',
+    },
+  },
+  projects: {
+    [projectId]: {
+      id: projectId,
+      owner_id: userId,
+      team_id: teamId,
+      name: '',
+      due_date: '',
+      description: '',
+      created_at: '',
+      updated_at: '',
+    },
+  },
+  tasks: {
+    [taskId]: {
+      id: taskId,
+      name: '',
+      description: '',
+      assigned_to: userId,
+      due_date: '',
+      completed: false,
+      project_id: projectId,
+      created_at: '',
+      updated_at: '',
+    },
+  },
+  teams: {
+    [teamId]: {
+      id: teamId,
+      name: '',
+      created_at: '',
+      updated_at: '',
+    },
+  },
+  user_team: {
+    [user_teamId]: {
+      user_id: userId,
+      team_id: teamId,
+    },
+  },
+  task_comments: {
+    [commentId]: {
+      id: commentId,
+      user_id: userId,
+      task_id: taskId,
+      comment: '',
+      created_at: '',
+    },
+  },
+}
