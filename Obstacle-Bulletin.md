@@ -44,6 +44,6 @@
   * Chat
   
 * Path:
-  * clone Skelton -> configuration Skelton -> build first route -> models ->  build tables and foreign keys -> make routes that included database queries
+  * clone Skelton -> configuration Skelton -> build cambam boards -> build first route -> models ->  build tables and foreign keys -> make routes that included database queries
 
 
