@@ -5,7 +5,7 @@
   * Id, firstName, lastName, email, username, password, profile_pic_url, created_at, updated_at
 
 ### Followers state: 
- * Contains the following:
+* Contains the following:
   * Id, user_id, blog_id, created_at, updated_at
 
 ### Likes State:
