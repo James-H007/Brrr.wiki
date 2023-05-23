@@ -44,6 +44,7 @@
     [blogId]: {
       id: blogId,
       owner_id: user_id,
+      default_blog: false,
       blog_title: '',
       banner_img_url: '',
       blog_avatar_url: '',
