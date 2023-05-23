@@ -13,8 +13,6 @@
 
 * Is our blog/ user posts route going to include the blog name or Id? For instance, api/blogs/:id or api/blogs/SterlingsBlog ?
 
-* Is user settings going to include delete user?
-
 * Will users be able to make posts privately?
 
 * Do we want to include the "palette" tab under users drop-down that has many themes? Or do we want light and dark mode, or no choice at all?
