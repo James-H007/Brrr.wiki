@@ -28,7 +28,9 @@
 * Contains the following:
   * Id, user_id, blog_id, created_at, updated_at
 
-``` state: {
+```
+{
+ state: {
   Users: {
     [user_id]: {
       id: user_id,
@@ -110,4 +112,6 @@
       updated_at: '',
     },
   },
-} ```
+} 
+}
+```
