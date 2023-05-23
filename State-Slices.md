@@ -29,7 +29,7 @@
   * Id, user_id, blog_id, created_at, updated_at
 
 ``` state: {
-  users: {
+  Users: {
     [user_id]: {
       id: user_id,
       firstName: '',
@@ -40,7 +40,7 @@
       created_at: '',
     },
   },
-  blogs: {
+  Blogs: {
     [blogId]: {
       id: blogId,
       owner_id: user_id,
@@ -54,7 +54,7 @@
       updated_at: '',
     },
   },
-  posts: {
+  Posts: {
     [postId]: {
       id: postId,
       blog: blog_id
@@ -72,7 +72,7 @@
       updated_at: '',
     },
   },
-  PostImages: {
+  post_images: {
     [imageId]: {
       id: imageId,
       post: post_id,
@@ -91,7 +91,7 @@
       updated_at: '',
     },
   },
-  post_comments: {
+  Comments: {
     [commentId]: {
       id: commentId,
       post: post_id,
@@ -101,7 +101,7 @@
       updated_at: '',
     },
   },
-  followers: {
+  Followers: {
     [follower_id]: {
       id: follower_id,
       following: user_id,
