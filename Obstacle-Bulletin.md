@@ -39,7 +39,10 @@
     * No.
 
 * What will be the character limit on blog names, blog titles, post titles, post bodies, and tags?
-    * 
+    * Limit for Blog Names: 30 characters
+    * Limit for Blog Titles: 50 characters
+    * Limit for Post Titles: 50 characters
+    * Limit for post bodies: 10,000 characters
 
 * Will our edit blog page have a side bar for posts, following, blog settings? If so, we could use this component in the user drop down as well.
 
