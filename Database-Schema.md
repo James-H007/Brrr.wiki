@@ -1,1 +1,1 @@
-![](https://github.com/James-H007/Brrr-Project/blob/main/Database%20Schema2.png?raw=true)
+![Database Schema](https://cdn.discordapp.com/attachments/1016893880307814430/1110358926832185395/image.png)
