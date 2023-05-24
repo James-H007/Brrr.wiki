@@ -368,7 +368,6 @@ Returns all the Blogs owned (created) by the current user.
               "post_title": "Second post",
               "post_type": "Text",
               "post_description": "I am not new to this world",
-              "post_caption": "Old person",
               "video_embed_code": "link",
               "image_embed_code": "link",
               "likes": 11,
@@ -424,7 +423,6 @@ Returns the details of a Blog specified by its id.
               "post_title": "First post",
               "post_type": "Text",
               "post_description": "I am new to this world",
-              "post_caption": "New person",
               "video_embed_code": "link",
               "image_embed_code": "link",
               "likes": 34,
@@ -441,7 +439,6 @@ Returns the details of a Blog specified by its id.
               "post_title": "different user post",
               "post_type": "Text",
               "post_description": "I am not new to this world",
-              "post_caption": "Old person",
               "video_embed_code": "link",
               "image_embed_code": "link",
               "likes": 11,
@@ -785,7 +782,6 @@ Returns all the posts posted by the current blog by the user.
           "post_title": "First post",
           "post_type": "Text",
           "post_description": "I am new to this world",
-          "post_caption": "New person",
           "video_embed_code": "link",
           "image_embed_code": "link",
           "likes": 34,
@@ -800,7 +796,6 @@ Returns all the posts posted by the current blog by the user.
           "post_title": "second user post",
           "post_type": "Text",
           "post_description": "I am not new to this world",
-          "post_caption": "Old person",
           "video_embed_code": "link",
           "image_embed_code": "link",
           "likes": 11,
@@ -851,7 +846,6 @@ Create and return a new post for a Blog specified by id.
       "post_title": "First post",
       "post_type": "Text",
       "post_description": "I am new to this world",
-      "post_caption": "New person",
       "video_embed_code (nullable)": "link",
       "image_embed_code (nullable)": "link",
       "Likes": 0,
@@ -877,7 +871,6 @@ Create and return a new post for a Blog specified by id.
       "errors": {
         "post_title": "Must be at least 8 Characters long",
         "post_description": "Must be 10 characters long",
-        "post_caption": "Much be 8 Characters long",
         "video_embed_code (nullable)": "Must be valid link",
         "image_embed_code (nullable)": "Must be valid link"
       }
@@ -951,7 +944,7 @@ Create and return a new post for a Blog specified by id.
       "message": "Validation error",
       "statusCode": 400,
       "errors": {
-        "post_caption": "Must be valid link"
+        "message": "Must be valid link"
       }
     }
     ```
@@ -1187,7 +1180,6 @@ Update and return an existing post.
         "post_title": "Must be at least 8 Characters long",
         "post_type": "Must select post type",
         "post_description": "Must be 10 characters long",
-        "post_caption": "Much be 8 Characters long",
         "video_embed_code (nullable)": "Must be valid link",
         "image_embed_code (nullable)": "Must be valid link"
       }
@@ -1317,7 +1309,6 @@ Delete an existing image for a Post.
           "post_title": "First post",
           "post_type": "Text",
           "post_description": "I am new to this world",
-          "post_caption": "New person",
           "video_embed_code": "link",
           "image_embed_code": "link",
           "likes": 34,
@@ -1332,7 +1323,6 @@ Delete an existing image for a Post.
           "post_title": "second user post",
           "post_type": "Text",
           "post_description": "I am not new to this world",
-          "post_caption": "Old person",
           "video_embed_code": "link",
           "image_embed_code": "link",
           "likes": 11,
