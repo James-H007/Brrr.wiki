@@ -12,12 +12,6 @@
 
 ![Tumblr Clone (5)](https://github.com/James-H007/Brrr-Project/assets/102698225/b9c251c8-6b4c-4a73-a588-156faa1a69b7)
 
-![Tumblr Clone (6)](https://github.com/James-H007/Brrr-Project/assets/102698225/ea5f82d2-147e-4d24-b749-89795bfa6c71)
-
-![Tumblr Clone (7)](https://github.com/James-H007/Brrr-Project/assets/102698225/594cf51f-c988-41ea-b062-2d66cdfb46d8)
-
-![Tumblr Clone (8)](https://github.com/James-H007/Brrr-Project/assets/102698225/5c11e897-8b21-44e5-b413-5249143588a8)
-
 ![Tumblr Clone (9)](https://github.com/James-H007/Brrr-Project/assets/102698225/e69e6b0c-afba-4d42-86f9-f5b797d5f429)
 
 ![Tumblr Clone (10)](https://github.com/James-H007/Brrr-Project/assets/102698225/c8340bfe-aa24-4cff-af75-eb031aefc44a)
