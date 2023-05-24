@@ -767,6 +767,16 @@ Returns all the posts posted by the current blog by the user.
 
     ```json
     {
+      Blog: {
+          "id": 1,
+          "ownerId": 1,
+          "title": "Welcome to the blog",
+          "default_blog": True,
+          "banner_img":"banner.png",
+          "blog_avatar":"default.png",
+          "blog_name": "Dunder888",
+          "createdAt": "2021-11-19 20:39:36",
+          "updatedAt": "2021-11-19 20:39:36",
       "Posts": [
         {
           "id": 1,
@@ -800,6 +810,7 @@ Returns all the posts posted by the current blog by the user.
         }
       ]
     }
+}
     ```
 
 ### Create a Text Post for a Blog based on the Blog's id
