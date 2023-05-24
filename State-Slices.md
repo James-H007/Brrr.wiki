@@ -59,8 +59,8 @@
   Posts: {
     [postId]: {
       id: postId,
-      blog: blog_id
-      owner: user_id
+      blog_id,
+      owner_id: user_id
       post_title: '',
       post_type: ''.
       post_description: '',
@@ -77,15 +77,15 @@
   post_images: {
     [imageId]: {
       id: imageId,
-      post: post_id,
+      post_id,
       image_url: '',
       created_at: '',
       updated_at: '',
     },
   },
   Likes: {
-    [likeId]: {
-      id: likeId,
+    [like_id]: {
+      id: like_id,
       liker: user_id,
       post: post_id,
       is_liked: true,
@@ -106,8 +106,8 @@
   Followers: {
     [follower_id]: {
       id: follower_id,
-      following: user_id,
       blog: blog_id,
+      is_following: true,
       created_at: '',
       updated_at: '',
     },
