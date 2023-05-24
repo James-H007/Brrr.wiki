@@ -1361,18 +1361,12 @@ Delete an existing image for a Post.
 
     ```json
     {
-      "id": 2,
-      "userId": 1,
-      "blogId": 1,
-      "post_type": "Link",
-      "post_description": "string",
-      "video_embed_code": "link",
-      "Likes": 1,
-      "Reblogs": 0,
-      "Comments":0,
-      "Notes":1,
-      "createdAt": "2021-11-19 20:39:36",
-      "updatedAt": "2021-11-19 20:39:36"
+      "id": 1,
+      "user_id": 1,
+      "post_id": 1,
+      "is_liked": true,
+      "created_at": datetime,
+      "updated_at": datetime
     }
     ```
 
@@ -1422,18 +1416,12 @@ Update and return an existing post.
 
     ```json
     {
-      "id": 2,
-      "userId": 1,
-      "blogId": 1,
-      "post_type": "Link",
-      "post_description": "string",
-      "video_embed_code": "link",
-      "Likes": 0,
-      "Reblogs": 0,
-      "Comments":0,
-      "Notes":0,
-      "createdAt": "2021-11-19 20:39:36",
-      "updatedAt": "2021-11-19 20:39:36"
+      "id": 1,
+      "user_id": 1,
+      "post_id": 1,
+      "is_liked": false,
+      "created_at": datetime,
+      "updated_at": datetime
     }
     ```
 
