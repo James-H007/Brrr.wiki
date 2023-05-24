@@ -11,7 +11,7 @@ Brrr, a Tumblr clone, is a website for users to share text, images, and video po
 * Logged out users are directed to a page displaying several recent posts.
 
 ## 2. Blogs
-* Logged in users ccan create multiple blogs.
+* Logged in users can create multiple blogs.
 * Logged in users can edit and delete their own posts.
 * Each blog can have a different blog avatar, banner, and follower count.
 * Blogs can host posts that will show up on feeds of followers.
