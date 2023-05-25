@@ -1489,10 +1489,10 @@ Update and return an existing post.
     }
     ```
 
-### See all the user's followerss
+### See all the user's followers
 -Require Authentication: True
 
--Require Authorization: True, must be logged in to see current user's likes
+-Require Authorization: True, must be logged in to see current blog's followers
 
   - Method: GET
   - URL: /api/blogs/followers
@@ -1531,7 +1531,7 @@ Update and return an existing post.
 -Require Authentication: True
 
   - Method: POST
-  - URL: /api/posts/:postId/likes
+  - URL: /api/posts/:postId/follow
   - Headers:
     - Content-Type: application/json
   - Body:
