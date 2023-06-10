@@ -17,38 +17,33 @@
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
   * When I'm on the `/` page or landing page:
     * I would like to be able to enter my email and password on a clearly laid out form.
-    * I would like the website to log me in upon successful completion of the log-ip form.
+    * I would like the website to log me in upon successful completion of the log-up form.
   * When I enter invalid data on the log-in form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
       * So that I can try again without needing to refill forms I entered valid data into.
-
-### Demo User
-
-* As an unregistered and unauthorized user, I would like an easy to find and clear button to allow me to visit the site as a guest without signing up or logging in.
-   * I can click on a Demo User button to log me in and allow me access as a normal user.
-     * So that I can test the site's features and functionality without needing to stop and enter credentials.
-
-### Log Out
-
 * As a logged in user, I want to log out via an easy to find log out button in the navigation bar's user dropdown.
   * While on any page of the site:
     * I can log out of my account and be redirected to the landing page.
       * So that I can easily log out to keep my information secure.
+* Demo User
+  * As an unregistered and unauthorized user, I would like an easy to find and clear button to allow me to visit the site as a guest without signing up 
+  or logging in.
+   * I can click on a Demo User button to log me in and allow me access as a normal user.
+     * So that I can test the site's features and functionality without needing to stop and enter credentials.
 
 ## BrrrBlogs
 
 ### Feature: Create BrrrBlogs
-- [ ] 1. When the logged in user clicks on the "person" icon on the navigation bar, there should be a drop down, that shows likes, following, and a list of the user's blogs. Above the stack of blogs, there should be a box with the text, "Blogs" and a "+ New" text which can be clicked on. Once clicked, the user should be navigated to the `/new/blog` route.
-- [ ] 2. Once the user is redirected, the user must type in a `blog_title`and `blog_name`. The `blog_name` must be unique.
+- [ ] 1. When the logged in user clicks on the "person" icon on the navigation bar, there should be a drop down, that shows likes, following, explore blogs, create a blog, and a list of the user's blogs. To create a new blog, click "Create a blog".
+- [ ] 2. Once the user is redirected, the user must type in a title and blog name. The blog name must be unique.
 - [ ] 3. Error validations must appear at the top if the user fails to meet the form requirements. `"You must enter a title."` and `"You must enter a blog name"` are the two requirements. If the user chooses a blog name that is already taken, there should be an error that appears at the top saying `"Blog name is taken!"`
 - [ ] 4. There should be a submit button on the bottom left of the page that says "Create Blog". Once the button is clicked, they will be redirected to the user's blog page.
-- [ ] 5. There should be a 'cancel' button, when clicked it should redirect the user to their feed. When the user goes back all the inputs and error validations should return to their default state.
 
 ### Feature: Viewing BrrrBlogs
-- [ ] 1. When the logged in user clicks on a `blog_name` or `blog_avatar` on their feed, they will be redirected to that user's blog. The route should be called `/:blog_name`.
+- [ ] 1. When the logged in user clicks on a `blog_name` or `blog_avatar` in their my blogs tab, they will be redirected to that user's blog. The route should be called `/:blog_name`.
 - [ ] 2. The blog should have a similar functionality to a feed, but instead we only see the posts of the respective blog. At the top of the blog, we should see the blog's banner, title, avatar, description and name.
 - [ ] 3. If the logged-in user is not following the blog owner, then there should be a `Follow` button at the top. Once clicked, the `Follow` button should turn into `Following` button. The user can toggle between following and not following the user with that button.
-- [ ] 4. If the logged-in user is the owner of that blog, there should be a blue `Blog Settings` button. When clicked on it should take you to the `/settings/blog/:blog_name`. If the user tries to use this route to edit another blog that they do not own, redirect them to an error page. The error page should say unauthorized access.
+- [ ] 4. If the logged-in user is the owner of that blog, there should be a pencil for editing the blog. When clicked on it should take you to the `/settings/blog/:blog_name`. Unauthorized users can't edit.
 
 ### Feature: Editing BrrrBlogs
 - [ ] 1. When the user clicks on "Blog Settings" when they are on their blog page or through the navigation bar drop menu, where they can also select "Blog Settings", they will be redirected to the `/settings/blog/:blog_name`. Authorization is required, if not, redirect the user to an error page.
