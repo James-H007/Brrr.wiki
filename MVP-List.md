@@ -7,32 +7,32 @@ Brrr, a Tumblr clone, is a website for users to share text, images, and video po
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in (liking posts).
-* Logged in users are directed to their profile page which displays their posts.
-* Logged out users are directed to a page displaying several recent posts.
+* Logged in users are directed to their feed.
+* Logged out users are redirected to the landing page and are prompted to log in.
 
 ## 2. Blogs
 * Logged in users can create multiple blogs.
 * Logged in users can edit and delete their own posts.
-* Each blog can have a different blog avatar, banner, and follower count.
+* Each blog can have a different blog avatar, banner, and description.
 * Blogs can host posts that will show up on feeds of followers.
 
 ## 3. Post for Various Post Types
 
 * Logged in users can post posts.
-* Logged in users can edit and delete their own posts.
-* All users can view a sampling of the most recent posts.
-* Users can have various post types such as text, images, or video.
+* Logged in users can edit and delete their own post descriptions.
+* Users can have various post types such as text, images, link, or video.
 
 ## 4. Likes
 
 * Logged in users can like posts.
 * Logged in users can remove their own like from posts.
 * All users can see how many users have liked a post.
+* Logged in users can see all the posts they liked.
 
 ## 5. Follows
 
 * Logged in users can follow other users.
-* All users can check how many people follow them.
+* All users can check the list of blogs they are following.
 * Users will see who they're following and their posts on their own feed.
 
 ## 7. Bonus Features
